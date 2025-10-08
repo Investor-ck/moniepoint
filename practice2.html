@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .carousel{
+            /* border: 2px solid red; */
+            margin: 100px auto;
+            /* height: 38vh; */      
+            display: flex;
+            width: 100%;
+            max-width: 1000px;
+            overflow-x: auto;
+        }
+        .group{
+            display: flex;
+            gap: 10px;
+            animation: spin 20s linear infinite;
+        }
+        .group{
+            padding-right: 10px;
+        }
+        .carousel::-webkit-scrollbar{
+            display: none;
+        }
+
+img{
+    border: 1px solid black;
+    border-radius: 10px;
+}
+@keyframes spin {
+    from { translate: 0;}
+    to {translate: -100%;}
+}
+
+summary {
+  cursor: pointer;
+  background: #3498db;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+details[open] summary {
+  background: #2980b9;
+}
+
+    </style>
+</head>
+<body>
+    
+
+
+
+    <div class="carousel">
+        <div class="group group1">
+            <div class="card"><img src="images/biz-1.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-2.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-3.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-4.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-5.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-6.png" alt="" width="200px" height="200px"></div>
+        </div>
+        <div class="group">
+            <div class="card"><img src="images/biz-1.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-2.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-3.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-4.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-5.png" alt="" width="200px" height="200px"></div>
+            <div class="card"><img src="images/biz-6.png" alt="" width="200px" height="200px"></div>
+        </div>
+    </div>
+
+    <details>
+  <summary>Click me</summary>
+  <p>I show up when you click!</p>
+</details>
+
+</body>
+</html>
